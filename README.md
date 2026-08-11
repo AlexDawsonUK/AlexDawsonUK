@@ -10,7 +10,7 @@ I have **25+** years of web development experience, specialising in web sustaina
 - I'm a contributor at the [Green Software Foundation](https://greensoftware.foundation/) on the [Software Carbon Intensity (SCI) for the Web](https://greensoftware.foundation/standards/sci-web/) project.
 - I'm also an assembly member and contributor to [ClimateAction.tech](https://climateaction.tech/).
 
-### Writing & Research
+### Education & Research
 - I've published [academic research](https://websitesustainability.com/#content) into web sustainability.
 - I've authored or co-authored **9** books or eBooks on web design or development.
 - I'm a contributing author of the [HTTP Archive Web Almanac](https://almanac.httparchive.org/en/2024/sustainability) (_2024 Sustainability Chapter_).
