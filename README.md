@@ -1,6 +1,6 @@
 Hello 👋, I'm **Alexander Dawson**.
 
-🛠 Web Developer | 🌎 Web Sustainability Specialist | 📖 Tech Writer
+🌎 Web Sustainability Specialist | 🛠 Web Developer | 📖 Tech Writer
 
 I have **25+** years of web development experience, specialising in web sustainability, inclusive design, and front-end performance.
 
